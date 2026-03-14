@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        flex-direction: column;
+      }
+      .grid {
+        display: flex;
+        justify-content: center;
+        justify-items: center;
+        align-items: center;
+        gap: 10px;
+        width: 210px;
+       
+        flex-wrap: wrap-reverse;
+      }
+      .tile {
+        width: 100px;
+        height: 100px;
+        border-radius: 16px;
+        background-color: #ccc;
+      }
+      .counter {
+        font-size: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="counter"></p>
+    <div class="grid"></div>
+    <script src="./1.js"></script>
+  </body>
+</html>
